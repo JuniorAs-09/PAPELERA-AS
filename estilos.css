@@ -1,0 +1,556 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+
+}
+
+
+
+.menu {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #0B5ED7;
+
+    padding: 20px 50px;
+
+    color: white;
+
+}
+
+
+
+.logo {
+
+    font-size: 25px;
+    font-weight: bold;
+
+}
+
+
+
+nav a {
+
+    color: white;
+    text-decoration: none;
+
+    margin-left: 25px;
+
+}
+
+
+
+.hero {
+
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px;
+
+    background-image: linear-gradient(
+        rgba(0, 80, 160, 0.65),
+        rgba(0, 80, 160, 0.65)
+    ),
+    url("imagenes/local.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+}
+
+
+
+.hero-texto h1 {
+
+    font-size: 45px;
+
+    color: #0B5ED7;
+
+}
+
+
+
+.hero-texto p {
+
+    font-size: 20px;
+
+    max-width: 700px;
+
+}
+
+
+
+.boton {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 15px 30px;
+
+    background-color: #66C7F4;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+}
+
+
+
+.productos {
+
+    padding: 70px 30px;
+
+    text-align: center;
+
+    background-color: #f8fbff;
+
+}
+
+
+
+.tarjetas {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.tarjeta {
+
+    width: 280px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background-color: white;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+.contacto {
+
+    background-color: #0B5ED7;
+
+    color: white;
+
+    padding: 40px;
+
+    text-align: center;
+
+}
+
+
+
+footer {
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+.tarjeta img {
+
+    width: 100%;
+
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+}
+
+@media(max-width:768px){
+
+    .tarjeta{
+
+        width: 90%;
+
+    }
+
+
+    .tarjeta img{
+
+        height: 220px;
+
+    }
+
+
+    .nosotros-contenido {
+
+    flex-direction: column;
+
+}
+
+
+.nosotros-imagen img {
+
+    width: 100%;
+
+    height: auto;
+
+}
+
+.galeria-contenedor {
+
+    grid-template-columns: 1fr;
+
+}
+
+}
+
+.nosotros {
+
+    padding: 70px 40px;
+
+    background-color: white;
+
+}
+
+
+
+.nosotros-contenido {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 50px;
+
+}
+
+
+
+.nosotros-texto {
+
+    max-width: 500px;
+
+}
+
+
+
+.nosotros-texto h2 {
+
+    color: #0B5ED7;
+
+    font-size: 35px;
+
+}
+
+
+
+.nosotros-imagen img {
+
+    width: 400px;
+
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+}
+
+.galeria {
+
+    padding: 70px 30px;
+
+    background-color: #f8fbff;
+
+    text-align: center;
+
+}
+
+
+
+.galeria h2 {
+
+    color: #0B5ED7;
+
+    font-size: 35px;
+
+    margin-bottom: 40px;
+
+}
+
+
+
+.galeria-contenedor {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+
+.galeria-contenedor img {
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    transition: transform 0.3s;
+
+}
+
+
+
+.galeria-contenedor img:hover {
+
+    transform: scale(1.05);
+
+}
+
+.whatsapp {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+
+    background-color: #25D366;
+
+    color: white;
+
+    padding: 15px 25px;
+
+
+    border-radius: 50px;
+
+
+    text-decoration: none;
+
+
+    font-weight: bold;
+
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+
+    z-index: 1000;
+
+}
+
+
+
+.whatsapp:hover {
+
+    background-color: #1ebe5d;
+
+}
+
+.contacto {
+
+    padding: 70px 30px;
+
+    background-color: #0B5ED7;
+
+    color: white;
+
+    text-align: center;
+
+}
+
+
+
+.contacto h2 {
+
+    font-size: 35px;
+
+}
+
+
+
+.contacto-contenedor {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+    margin-top: 40px;
+
+}
+
+
+
+.dato-contacto {
+
+    background-color: white;
+
+    color: #333;
+
+    width: 280px;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+}
+
+
+
+.dato-contacto a {
+
+    color: #0B5ED7;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+}
+
+.mapa {
+
+    margin-top: 50px;
+
+}
+
+
+.mapa h3 {
+
+    margin-bottom: 20px;
+
+    font-size: 28px;
+
+}
+
+
+.mapa iframe {
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+
+}
+
+.logo img {
+
+    width: 120px;
+
+    height: auto;
+
+    display: block;
+
+}
+
+.menu-btn {
+
+    display: none;
+
+    background-color: #0B5ED7;
+
+    color: white;
+
+    border: none;
+
+    font-size: 25px;
+
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+}
+
+
+
+@media(max-width:768px){
+
+
+    .menu {
+
+        padding: 15px 25px;
+
+    }
+
+
+    .menu-btn {
+
+        display: block;
+
+    }
+
+
+
+    nav {
+
+        display: none;
+
+        flex-direction: column;
+
+        width: 100%;
+
+        text-align: center;
+
+        margin-top: 20px;
+
+    }
+
+
+
+    nav a {
+
+        margin: 10px 0;
+
+    }
+
+
+
+    nav.mostrar {
+
+        display: flex;
+
+    }
+
+
+}
